@@ -4,7 +4,7 @@ Three responsive static pages: overview, phase progress, and language informatio
 
 Run `python build.py` in this directory to rebuild the pages . Serve `dist/` with `python -m http.server 4173 --directory dist` and open http://localhost:4173.
 
-The progress page reflects the Phase 4 checklist dated 1 November 2026. Markdown download links have been removed. Progress is a snapshot, not a live integration. Contact links open the visitor's email or phone application.
+Impossible is an early-stage commercial AI compiler and local inference runtime company building CUDA-to-Hexagon tooling for enterprise and edge AI teams. The site describes planned commercial runtime licensing, hardware qualification SDKs, and custom model deployment support; these are commercialization offerings, not claims of released products. The progress page reflects the Phase 4 checklist dated 1 November 2026. Progress is a snapshot, not a live integration. The contact link uses a placeholder domain email; replace it before launch.
 
 The homepage uses the Dusk theme and a locally stored Unsplash landscape credited in the footer. A continuous Three.js shot follows typed CUDA as a glass plate lifts from a titanium laptop and crosses the Rust, LLVM and Hexagon gates. Their etched rims light up as the code passes. A three-contact connector represents the C caller's buffer pointers. The stream then reaches the illustrated NPU, where the glass lid settles over the die and a pulse follows the board traces. The right-hand caption identifies the language, representation or hardware at each stage. Scroll controls the camera on desktop and mobile. Reduced motion, unavailable WebGL and disabled JavaScript use a still image and a readable walkthrough.
 

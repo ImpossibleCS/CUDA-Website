@@ -3,8 +3,8 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 p = root / 'build.py'
 s = p.read_text(encoding='utf-8')
-s = s.replace('<a href="sources/project-plan.md">Project plan</a><a href="sources/phase-4-checklist.md">Current checklist</a><a href="sources/cuda-subset-v0.md">CUDA v0 contract</a>', '<a href="index.html#journey">How it works</a><a href="index.html#finished">The finished vision</a><a href="mailto:adiyn.ms6@gmail.com">Start a conversation</a>')
-s = s.replace('<span>Experimental software. Qualcomm and NVIDIA are their owners’ trademarks.</span>', '<span>Independent research. Qualcomm and NVIDIA trademarks belong to their owners.</span>')
+s = s.replace('<a href="sources/project-plan.md">Project plan</a><a href="sources/phase-4-checklist.md">Current checklist</a><a href="sources/cuda-subset-v0.md">CUDA v0 contract</a>', '<a href="index.html#journey">How it works</a><a href="index.html#finished">The finished vision</a><a href="mailto:founders@impossibleCS.com">Start a conversation</a>')
+s = s.replace('<span>Experimental software. Qualcomm and NVIDIA are their owners’ trademarks.</span>', '<span>Commercial AI compiler and runtime. Qualcomm and NVIDIA trademarks belong to their owners.</span>')
 s = s.replace('<a href="#main">Back to top</a></div></footer>', '<a href="#main">Back to top</a></div><p class="photo-credit">Landscape: <a href="https://unsplash.com/photos/3sc0AFcKoAo">Pascal Debrunner / Unsplash</a></p></footer>')
 s = s.replace('<a class="text-link" href="sources/phase-4-checklist.md">Read the current checklist</a>', '<a class="text-link" href="#phase-four">Inside phase 4</a>')
 s = s.replace('<a href="sources/phase-4-checklist.md">Read the evidence checklist</a>', '<a href="index.html#finished">What the finished platform means</a>')
