@@ -35,6 +35,6 @@ if(motionPreference.matches && 'IntersectionObserver' in window){
       }
     }
   },{threshold:.12});
-  document.querySelectorAll('.principles article,.today-links a,.vision-list article,.contact,.statement')
+  document.querySelectorAll('.offerings article,.vision-list > div,.evidence article')
     .forEach(element=>observer.observe(element));
 }
